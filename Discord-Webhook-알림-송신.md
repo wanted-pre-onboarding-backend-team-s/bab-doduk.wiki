@@ -178,7 +178,7 @@ public void sendAsyncWebhookMessage(User user) {
    
 해당 부분을 `Scheduler`의 스레드 풀을 설정해 해결하였습니다.   
 스레드 풀을 이용해 `@Scheduled` 어노테이션을 사용하는 메서드의 실행 시 동시에 실행될 수 있는 스레드의 수를 제한할 수 있습니다.  
-따라서 `Parallel()`의 성능 문제도 해결할 수 있습니다. 
+따라서 `Parallel()`의 성능 문제도 해결할 수 있었습니다. 
 
 ## ⌨️ &nbsp;&nbsp; 6. 참고 레퍼런스
 [RestTemplate과 WebClient](https://tecoble.techcourse.co.kr/post/2021-07-25-resttemplate-webclient/)  
